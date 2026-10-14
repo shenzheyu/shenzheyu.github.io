@@ -1,0 +1,46 @@
+/* Shared publication lists on the homepage and full publications page. */
+.publication-year__title {
+  margin-top: 1.5em;
+  margin-bottom: 0.8em;
+}
+
+.publication-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+
+  .publication {
+    margin-bottom: 1.5em;
+    overflow-wrap: anywhere;
+  }
+
+  .publication__title {
+    margin: 0 0 0.25em;
+    font-weight: 600;
+    line-height: 1.4;
+
+    a {
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .publication__authors,
+  .publication__venue {
+    margin: 0 0 0.2em;
+    font-size: 0.9em;
+    line-height: 1.5;
+  }
+
+  .publication__venue {
+    color: var(--global-text-color-light);
+  }
+}
+
+.publication-note {
+  color: var(--global-text-color-light);
+  font-size: 0.9em;
+}

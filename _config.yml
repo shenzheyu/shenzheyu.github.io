@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Zheyu Shen's Personal Homepage"
+title                    : "Zheyu Shen's Homepage"
 title_separator          : "-"
 name                     : &name "Zheyu Shen"
-description              : &description "a third year Ph.D. student from University of Maryland, College Park"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Ph.D. student at the University of Maryland, College Park, working on machine learning and systems."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://shenzheyu.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -51,7 +51,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "https://github.com/shenzheyu"
+  github           : "shenzheyu"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "zheyushen"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username

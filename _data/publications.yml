@@ -1,0 +1,186 @@
+# Publications from CurriculumVitae/Tex/publications.tex.
+# Selected entries are the uncommented items in the CV source.
+
+- id: "arctic-text2sql-r1"
+  title: "Arctic-Text2SQL-R1: Simple Rewards, Strong Reasoning in Text-to-SQL."
+  authors: "Z. Yao, G. Sun, Ł. Borchmann, <strong>Zheyu Shen</strong>, M. Deng, B. Zhai, H. Zhang, A. Li, Y. He."
+  year: 2026
+  venue: "ACL Findings 2026"
+  paper_url: "https://aclanthology.org/2026.findings-acl.1345/"
+  selected: true
+
+- id: "invisible-tokens-visible-bills"
+  title: "Position: Invisible Tokens, Visible Bills: The Urgent Need to Audit Hidden Operations in Opaque LLM Services."
+  authors: "G. Sun, Z. Wang, X. Zhao, B. Tian, <strong>Zheyu Shen</strong>, Y. He, J. Xing, A. Li."
+  year: 2026
+  venue: "ICML 2026 Position Paper Track"
+  paper_url: "https://openreview.net/forum?id=hK18UPBZvu"
+  selected: false
+
+- id: "vision-language-action-robotics-survey"
+  title: "Vision-Language-Action in Robotics: A Survey of Datasets, Benchmarks, and Data Engines."
+  authors: "Z. Wang, B. Wang, H. Zhang, T. Du, T. Chen, G. Sun, Y. He, <strong>Zheyu Shen</strong>, W. Ye, A. Li."
+  year: 2026
+  venue: "Transactions on Machine Learning Research (TMLR), 2026"
+  paper_url: "https://openreview.net/forum?id=tAaWFpvnmm"
+  selected: false
+
+- id: "transformer-layer-dropping"
+  title: "Uncovering the Redundancy in Transformers via a Unified Study of Layer Dropping."
+  authors: "S. He, G. Sun, <strong>Zheyu Shen</strong>, A. Li."
+  year: 2026
+  venue: "Transactions on Machine Learning Research (TMLR), 2026"
+  paper_url: "https://openreview.net/forum?id=1I7PCbOPfe"
+  selected: true
+
+- id: "heterovdiff"
+  title: "HeteroVDiff: Pipelining Video Diffusion across Mobile NPU and GPU with Shared Weights."
+  authors: "<strong>Zheyu Shen</strong>, Z. Wang, Y. He, G. Sun, Y. Zhang, Y. Wang, W. Ye, A. Li."
+  year: 2026
+  venue: "arXiv preprint arXiv:2610.16244 (2026)"
+  paper_url: "https://arxiv.org/abs/2610.16244"
+  selected: true
+
+- id: "arc-kv"
+  title: "ARC-KV: Amortizing Anchor Search for Reconstruction-Based KV Cache Compaction."
+  authors: "<strong>Zheyu Shen</strong>, G. Wang, D. Tu, M. Zhang, Y. Li, A. Aziz, C. Tang, A. Li."
+  year: 2026
+  venue: "arXiv preprint arXiv:2609.36835 (2026)"
+  paper_url: "https://arxiv.org/abs/2609.36835"
+  selected: true
+
+- id: "tacgen"
+  title: "TacGen: Touch Is a Necessary Dimension of Physical-World Representation – Addressing Tactile Data Scarcity with Scalable Vision-to-Touch Alignment and Generation."
+  authors: "W. Ye, A. Das, S. Chen, Y. Wang, B. Tian, G. Sun, S. He, <strong>Zheyu Shen</strong>, Z. Wang, Y. He, and others."
+  year: 2026
+  venue: "arXiv preprint arXiv:2606.29173 (2026)"
+  paper_url: "https://arxiv.org/abs/2606.29173"
+  selected: false
+
+- id: "drop-then-recovery"
+  title: "Drop-Then-Recovery: How Redundant Are Vision-Language-Action Models?"
+  authors: "G. Sun, K. Feng, S. He, X. Gong, Y. He, Z. Wang, <strong>Zheyu Shen</strong>, W. Ye, R. R. Kompella, G. Liu, A. Li."
+  year: 2026
+  venue: "arXiv preprint arXiv:2606.27755 (2026)"
+  paper_url: "https://arxiv.org/abs/2606.27755"
+  selected: false
+
+- id: "cognibit"
+  title: "Cognibit: From Digital Exhaustion to Real-World Connection Through Gamified Territory Control and LLM-Powered Twin Networking."
+  authors: "W. Ye, S. Chen, Y. Wang, S. He, B. Tian, G. Sun, Z. Wang, Z. Wang, Y. He, <strong>Zheyu Shen</strong>, and others."
+  year: 2026
+  venue: "arXiv preprint arXiv:2604.04351 (2026)"
+  paper_url: "https://arxiv.org/abs/2604.04351"
+  selected: false
+
+- id: "rocket"
+  title: "ROCKET: Residual-Oriented Multi-Layer Alignment for Spatially-Aware Vision-Language-Action Models."
+  authors: "G. Sun, T. Du, K. Feng, C. Luo, X. Ding, <strong>Zheyu Shen</strong>, Z. Wang, Y. He, A. Li."
+  year: 2026
+  venue: "arXiv preprint arXiv:2602.17951 (2026)"
+  paper_url: "https://arxiv.org/abs/2602.17951"
+  selected: false
+
+- id: "fedmoa"
+  title: "FedMOA: Federated GRPO for Personalized Reasoning LLMs under Heterogeneous Rewards."
+  authors: "Z. Wang, D. Jung, Y. He, G. Sun, <strong>Zheyu Shen</strong>, M. Lee, A. Li."
+  year: 2026
+  venue: "arXiv preprint arXiv:2602.00453 (2026)"
+  paper_url: "https://arxiv.org/abs/2602.00453"
+  selected: false
+
+- id: "symrtlo"
+  title: "SymRTLO: Enhancing RTL Code Optimization with LLMs and Neuron-Inspired Symbolic Reasoning."
+  authors: "Y. Wang, W. Ye, P. Guo, Y. He, Z. Wang, B. Tian, S. He, G. Sun, <strong>Zheyu Shen</strong>, S. Chen, and others."
+  year: 2025
+  venue: "NeurIPS 2025"
+  paper_url: "https://proceedings.neurips.cc/paper_files/paper/2025/file/479922a6341a8035f75bcc11598ae1a9-Paper-Conference.pdf"
+  selected: false
+
+- id: "bag-of-tricks-sparse-moe"
+  title: "Bag of Tricks for Sparse Mixture-of-Experts: A Benchmark Across Reasoning, Efficiency, and Safety."
+  authors: "M. Qiu<sup>*</sup>, <strong>Zheyu Shen</strong><sup>*</sup>, P. Li, A. Li, T. Chen."
+  year: 2025
+  venue: "EMNLP Findings 2025"
+  paper_url: "https://aclanthology.org/2025.findings-emnlp.43/"
+  selected: true
+
+- id: "edgelora"
+  title: "EdgeLoRA: An Efficient Multi-Tenant LLM Serving System on Edge Devices."
+  authors: "<strong>Zheyu Shen</strong>, Y. He, Z. Wang, Y. Zhang, G. Sun, W. Ye, A. Li."
+  year: 2025
+  venue: "MobiSys 2025"
+  paper_url: "https://dl.acm.org/doi/10.1145/3711875.3729141"
+  selected: true
+
+- id: "predictive-auditing-hidden-tokens"
+  title: "Predictive Auditing of Hidden Tokens in LLM APIs via Reasoning Length Estimation."
+  authors: "Z. Wang, G. Sun, Y. He, <strong>Zheyu Shen</strong>, B. Tian, A. Li."
+  year: 2025
+  venue: "arXiv preprint arXiv:2508.00912 (2025)"
+  paper_url: "https://arxiv.org/abs/2508.00912"
+  selected: false
+
+- id: "cognipair"
+  title: "CogniPair: From LLM Chatbots to Conscious AI Agents – GNWT-Based Multi-Agent Digital Twins for Social Pairing – Dating & Hiring Applications."
+  authors: "W. Ye, S. Chen, Y. Wang, S. He, B. Tian, G. Sun, Z. Wang, Z. Wang, Y. He, <strong>Zheyu Shen</strong>, and others."
+  year: 2025
+  venue: "arXiv preprint arXiv:2506.03543 (2025)"
+  paper_url: "https://arxiv.org/abs/2506.03543"
+  selected: false
+
+- id: "coin"
+  title: "CoIn: Counting the Invisible Reasoning Tokens in Commercial Opaque LLM APIs."
+  authors: "G. Sun, Z. Wang, B. Tian, M. Liu, <strong>Zheyu Shen</strong>, S. He, Y. He, W. Ye, Y. Wang, A. Li."
+  year: 2025
+  venue: "arXiv preprint arXiv:2505.13778 (2025)"
+  paper_url: "https://arxiv.org/abs/2505.13778"
+  selected: false
+
+- id: "prada"
+  title: "Prada: Black-Box LLM Adaptation with Private Data on Resource-Constrained Devices."
+  authors: "Z. Wang, Y. He, <strong>Zheyu Shen</strong>, Y. Li, G. Sun, M. Lee, A. Li."
+  year: 2025
+  venue: "arXiv preprint arXiv:2503.14932 (2025)"
+  paper_url: "https://arxiv.org/abs/2503.14932"
+  selected: true
+
+- id: "flora"
+  title: "Flora: Federated Fine-Tuning Large Language Models with Heterogeneous Low-Rank Adaptations."
+  authors: "Z. Wang, <strong>Zheyu Shen</strong>, Y. He, G. Sun, H. Wang, L. Lyu, A. Li."
+  year: 2024
+  venue: "NeurIPS 2024"
+  paper_url: "https://proceedings.neurips.cc/paper_files/paper/2024/file/28312c9491d60ed0c77f7fff4ad86dd1-Paper-Conference.pdf"
+  selected: true
+
+- id: "shed"
+  title: "SHED: Shapley-Based Automated Dataset Refinement for Instruction Fine-Tuning."
+  authors: "Y. He, Z. Wang, <strong>Zheyu Shen</strong>, G. Sun, Y. Dai, Y. Wu, H. Wang, A. Li."
+  year: 2024
+  venue: "NeurIPS 2024"
+  paper_url: "https://proceedings.neurips.cc/paper_files/paper/2024/file/b3cff9947cde08b4fa70652cb8ac9209-Paper-Conference.pdf"
+  selected: false
+
+- id: "revisiting-federated-fine-tuning"
+  title: "Revisiting Federated Fine-Tuning: A Single Communication Round is Enough for Foundation Models."
+  authors: "Z. Wang, B. Tian, Y. He, <strong>Zheyu Shen</strong>, G. Sun, Y. Liu, L. Liu, M. Liu, A. Li."
+  year: 2024
+  venue: "arXiv preprint arXiv:2412.04650 (2024)"
+  paper_url: "https://arxiv.org/abs/2412.04650"
+  selected: false
+
+- id: "sharelora"
+  title: "ShareLoRA: Less Tuning, More Performance for LoRA Fine-tuning of LLMs."
+  authors: "<strong>Zheyu Shen</strong>, G. Sun, Y. He, Z. Wang, Y. Zhang, S. Kundu, E. P. Xing, H. Wang, A. Li."
+  year: 2024
+  venue: "Preprint (OpenReview, 2024)"
+  paper_url: "https://openreview.net/forum?id=O6QZ4W6GXt"
+  selected: false
+
+- id: "domino"
+  title: "Domino: Eliminating Communication in LLM Training via Generic Tensor Slicing and Overlapping."
+  authors: "G. Wang, C. Zhang, <strong>Zheyu Shen</strong>, A. Li, O. Ruwase."
+  year: 2024
+  venue: "arXiv preprint arXiv:2409.15241 (2024)"
+  paper_url: "https://arxiv.org/abs/2409.15241"
+  selected: true

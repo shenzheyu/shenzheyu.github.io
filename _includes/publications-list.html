@@ -1,0 +1,16 @@
+{% assign publication_years = include.publications | group_by: "year" | sort: "name" | reverse %}
+{% assign year_heading_level = include.heading_level | default: 2 %}
+{% for publication_year in publication_years %}
+  <section class="publication-year" aria-labelledby="publications-{{ publication_year.name }}">
+    <h{{ year_heading_level }} id="publications-{{ publication_year.name }}" class="publication-year__title">{{ publication_year.name }}</h{{ year_heading_level }}>
+    <ul class="publication-list">
+      {% for publication in publication_year.items %}
+        <li class="publication" id="{{ publication.id }}">
+          <p class="publication__title"><a href="{{ publication.paper_url | escape }}">{{ publication.title | escape }}</a></p>
+          <p class="publication__authors">{{ publication.authors }}</p>
+          <p class="publication__venue"><em>{{ publication.venue | escape }}</em></p>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}
