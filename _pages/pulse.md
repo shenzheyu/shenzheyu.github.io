@@ -1,14 +1,14 @@
 ---
 permalink: /pulse/
 title: "Pulse"
+sitemap: false
 ---
 
 Pulse is a private health dashboard that I run for myself and my family. It reads the data our Fitbit devices sync to
 Google Health and turns it into daily recovery, strain, sleep and stress scores, a history of sleep and workouts, and a
 journal that shows how habits affect those scores.
 
-This copy of Pulse runs on a computer in my home. It is reachable only over a private network, has no public sign-up,
-and is not a commercial service. It is built on [Pulse](https://github.com/adityaongit/pulse), open-source software that
+This copy of Pulse runs on a computer in my home. Sign-up is by invitation only, and it is not a commercial service. It is built on [Pulse](https://github.com/adityaongit/pulse), open-source software that
 anyone can run for themselves.
 
 ## Your Google account

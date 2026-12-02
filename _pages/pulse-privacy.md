@@ -1,6 +1,7 @@
 ---
 permalink: /pulse/privacy/
 title: "Pulse Privacy Policy"
+sitemap: false
 ---
 
 Effective 2 December 2026.
@@ -57,14 +58,14 @@ unless you turn it on with an API key for an AI provider you choose. When you as
 provider your question, the earlier messages in the chat, and the parts of your data needed to answer it. The provider
 handles it under your own account and its terms. Nothing is sent until you ask, or after you turn the coach off.
 
-Traffic between your devices and the app travels over Tailscale, an encrypted private network. Tailscale carries the
-encrypted traffic but cannot read it and has no access to the database.
+Connections to the app reach my computer through Tailscale, whose servers relay the HTTPS connection without decrypting
+it. Tailscale cannot read your traffic and has no access to the database.
 
 ## Storage and security
 
 Your data is stored in the app's own PostgreSQL database on a computer I run at home. It is not copied to any cloud
-service. The app is reachable only from devices on my private network, every connection uses HTTPS, each person can see
-only their own data, and sign-in attempts are rate-limited. No system is perfectly secure; if a breach affects your
+service. Sign-up is by invitation only, every connection uses HTTPS, each person can see only their own data, and
+sign-in attempts are rate-limited. No system is perfectly secure; if a breach affects your
 data, I will tell you without delay.
 
 ## Retention and deletion

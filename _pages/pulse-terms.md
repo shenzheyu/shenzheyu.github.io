@@ -1,6 +1,7 @@
 ---
 permalink: /pulse/terms/
 title: "Pulse Terms of Service"
+sitemap: false
 ---
 
 Effective 2 December 2026.
